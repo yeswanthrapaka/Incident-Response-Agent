@@ -1,0 +1,6 @@
+{
+  "name": "MEMORY MATTERS",
+  "description": "Enterprise AI Incident Intelligence, Investigation & Response Platform powered by multi-agent Groq reasoning and Hindsight Cloud persistent memory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
